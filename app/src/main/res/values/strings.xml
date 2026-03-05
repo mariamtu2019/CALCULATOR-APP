@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Simple Calculator</string>
+    <string name="hint_number_a">Number A</string>
+    <string name="hint_number_b">Number B</string>
+    <string name="btn_add">+</string>
+    <string name="btn_sub">-</string>
+    <string name="btn_mul">×</string>
+    <string name="btn_div">÷</string>
+    <string name="result_default">Result will appear here</string>
+    <string name="invalid_input">Please enter valid numbers</string>
+    <string name="div_by_zero">Cannot divide by zero</string>
+    <string name="result_format">%1$.2f</string>
+</resources>

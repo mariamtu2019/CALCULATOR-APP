@@ -1,0 +1,5 @@
+<resources>
+    <color name="background_color">#FFFFFF</color>
+    <color name="primary_text_color">#222222</color>
+    <color name="secondary_text_color">#666666</color>
+</resources>
